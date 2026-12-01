@@ -59,7 +59,8 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier with filter
 
-*[ Insert the half wave rectifier with filter circuit diagram here ]*
+<img width="686" height="441" alt="Screenshot 2026-12-02 002012" src="https://github.com/user-attachments/assets/067a5f24-ebb1-41a8-997e-84eb956d74ac" />
+
 
 **Figure 2:** Half wave rectifier with filter
 
